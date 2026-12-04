@@ -1,0 +1,40 @@
+{
+  "name": "stubjolt",
+  "version": "0.1.0",
+  "description": "Local-first API mocks, response mutations and chaos proxy",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24.0.0"
+  },
+  "bin": {
+    "stubjolt": "bin/stubjolt.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "ui/dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/stubjolt.js",
+    "demo": "node examples/backend.js",
+    "build": "vite build --config ui/vite.config.js",
+    "test": "node --test",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "http-proxy": "^1.18.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0"
+  }
+}
